@@ -88,7 +88,7 @@ smallvec = { version = "1.15", features = ["union", "const_generics", "serde"] }
 # String and data processing
 regex = "1.12"
 url = { version = "2.5", features = ["serde"] }
-base64 = "0.22.1"
+base64 = "0.23.1"
 bytes = "1.11.1"
 lasso = { version = "0.7", features = ["multi-threaded"] }
 
